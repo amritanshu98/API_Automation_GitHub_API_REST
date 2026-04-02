@@ -1,0 +1,42 @@
+ 
+# Python 
+__pycache__/ 
+*.py[cod] 
+*.pyo 
+*.pyd 
+.Python 
+*.egg-info/ 
+dist/ 
+build/ 
+*.egg 
+  
+# Virtual environments 
+.venv/ 
+venv/ 
+env/ 
+ENV/ 
+  
+# Pytest / coverage 
+.pytest_cache/ 
+.cache/ 
+htmlcov/ 
+.coverage 
+coverage.xml 
+*.cover 
+  
+# Allure reports 
+allure-results/ 
+allure-report/ 
+  
+# IDE 
+.idea/ 
+.vscode/ 
+*.iml 
+  
+# Environment / secrets - NEVER commit your GitHub PAT 
+.env 
+*.env 
+  
+# OS 
+.DS_Store 
+Thumbs.db 

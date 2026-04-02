@@ -1,0 +1,52 @@
+{
+  "repo_schema": {
+    "type": "object",
+    "required": ["id", "name", "full_name", "owner", "private", "html_url"],
+    "properties": {
+      "id": { "type": "integer" },
+      "name": { "type": "string" },
+      "full_name": { "type": "string" },
+      "private": { "type": "boolean" },
+      "html_url": { "type": "string" },
+      "owner": {
+        "type": "object",
+        "required": ["login", "id"],
+        "properties": {
+          "login": { "type": "string" },
+          "id": { "type": "integer" }
+        }
+      }
+    }
+  },
+  "issue_schema": {
+    "type": "object",
+    "required": ["id", "number", "title", "state", "html_url"],
+    "properties": {
+      "id": { "type": "integer" },
+      "number": { "type": "integer" },
+      "title": { "type": "string" },
+      "state": { "type": "string", "enum": ["open", "closed"] },
+      "html_url": { "type": "string" }
+    }
+  },
+  "gist_schema": {
+    "type": "object",
+    "required": ["id", "description", "public", "html_url", "files"],
+    "properties": {
+      "id": { "type": "string" },
+      "description": { "type": "string" },
+      "public": { "type": "boolean" },
+      "html_url": { "type": "string" },
+      "files": { "type": "object" }
+    }
+  },
+  "user_schema": {
+    "type": "object",
+    "required": ["id", "login", "type"],
+    "properties": {
+      "id": { "type": "integer" },
+      "login": { "type": "string" },
+      "type": { "type": "string" }
+    }
+  }
+}
